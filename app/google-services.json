@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "746811035396",
+    "project_id": "arogyasahaya-84548",
+    "storage_bucket": "arogyasahaya-84548.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:746811035396:android:0f1c02de2c1fa779d88a51",
+        "android_client_info": {
+          "package_name": "com.example.arogyasahaya"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAsMhks9icyX-Rx1zlm9NPIv5vUB4a1zkQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
